@@ -1,3 +1,25 @@
+# nativechecker — Rust core (Fase 8)
+
+> **Rust reimplementation as server core** in
+> [samp-server-rust](https://github.com/NathanKanaeru/samp-rust),
+> always on (no `plugins` line needed): after all native binding
+> at script load, unregistered natives are logged in the
+> original format `Error: Function not registered: '<name>'`
+> (`crates/samp-server-script/src/nativechecker.rs`, mirrored in
+> [`rust/nativechecker.rs`](rust/nativechecker.rs)). Ledger:
+> 0 natives, 0 `.inc`. Built-in stubs are counted separately,
+> never reported as missing. QA: 2 tests, see
+> [`rust/QA-LEDGER.md`](rust/QA-LEDGER.md).
+>
+> Credits: original nativechecker plugin by **Wyu**. No licence
+> file in the original repo (unchanged). Fork of
+> [Konstantinos-Sk/Nativechecker](https://github.com/Konstantinos-Sk/Nativechecker);
+> original docs below.
+
+---
+
+---
+
 #Nativechecker plugin by Wyu
 
 
